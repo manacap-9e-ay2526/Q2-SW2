@@ -1,0 +1,48 @@
+/* Page */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Foot Insurance */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Brand image */
+.brand-img {
+  height: 50px;
+  width: auto;
+  vertical-align: middle;
+}
+
+/* Nav-text white, yellow hover */
+.navbar .nav-link {
+  color: white;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #ffc107;
+  text-decoration: none;
+}
+
+/* Footer styling */
+.site-footer {
+  background-color: #212529;
+  color: white;
+}
+th  {
+  color: rgb(116, 64, 136);
+  
+}
+
